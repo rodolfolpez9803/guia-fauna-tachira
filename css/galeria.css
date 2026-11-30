@@ -1,0 +1,7 @@
+/* Galería documental y créditos de fotografías. */
+.photo-gallery-grid { align-items:stretch; }
+.photo-reference { display:flex; flex-direction:column; }
+.photo-reference figcaption { flex:1; }
+.photo-reference figcaption > a { margin-top:4px; }
+.photo-reference img { transition:transform .25s ease; }
+.photo-reference > a:hover img { transform:scale(1.025); }

@@ -1,0 +1,7 @@
+/* Catálogo de fauna: tarjetas, filtros y resultados de búsqueda. */
+#animalCards { align-items:stretch; }
+#animalCards .animal-card { min-width:0; text-decoration:none; color:inherit; }
+#animalCards .animal-card:focus-visible { outline:3px solid #e5b95c; outline-offset:3px; }
+#animalCards .animal-card p { line-height:1.5; }
+.toolbar select { cursor:pointer; }
+.chip:focus-visible { outline:3px solid #e5b95c; outline-offset:2px; }

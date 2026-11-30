@@ -1,0 +1,37 @@
+/* Catálogo y fichas individuales de especies documentadas */
+.species-intro{margin:0 0 24px}
+.species-tools{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:20px;margin-bottom:22px;box-shadow:0 5px 18px rgba(23,63,53,.035)}
+.species-tools label{display:block;color:var(--forest);font-weight:800;font-size:14px;margin-bottom:8px}
+.species-tools input{width:100%;padding:13px 14px;border:1px solid var(--line);border-radius:10px;background:#fffefa;color:var(--ink);font:inherit}
+.species-filters{display:flex;flex-wrap:wrap;gap:8px;margin-top:13px}
+.filter-chip{border:1px solid var(--line);border-radius:999px;background:#fffefa;color:var(--forest);padding:8px 14px;font:700 12px inherit;cursor:pointer}
+.filter-chip.active,.filter-chip:hover{background:var(--forest);color:white;border-color:var(--forest)}
+.documented-species-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.documented-species-card{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:20px;box-shadow:0 5px 18px rgba(23,63,53,.035);display:flex;flex-direction:column;min-height:275px}
+.documented-species-icon{font-size:30px;width:52px;height:52px;display:grid;place-items:center;background:#edf2e9;border-radius:15px;margin-bottom:12px}
+.documented-species-meta{display:flex;flex-wrap:wrap;align-items:center;gap:7px;color:var(--leaf);font-size:10px;font-weight:850;letter-spacing:.08em;text-transform:uppercase}
+.evidence-pill{padding:4px 8px;background:#f2f0e5;border:1px solid #e5dfcb;border-radius:999px;color:#716039;letter-spacing:0;text-transform:none}
+.documented-species-card h2{margin:10px 0 3px;color:var(--forest);font-size:20px;line-height:1.2}
+.scientific-name{margin:0 0 10px;color:var(--muted);font-size:13px}
+.locality{font-size:13px;color:var(--muted);line-height:1.5;margin:0 0 15px;flex:1}
+.species-open{font-size:13px;font-weight:850;color:var(--forest);text-decoration:none}
+.species-open:hover{text-decoration:underline}
+.species-empty{padding:30px;background:var(--paper);border:1px dashed var(--line);border-radius:16px;text-align:center;color:var(--muted)}
+.species-detail-hero{background:linear-gradient(125deg,#173f35,#2b6752);color:#fff;padding:42px 0 48px}
+.species-detail-hero .kicker{color:#d5e6d6}
+.species-detail-hero h1{font-size:clamp(30px,4vw,46px);line-height:1.12;margin:8px 0;color:#fff}
+.species-detail-hero p{color:rgba(255,255,255,.86);max-width:780px;margin:0}
+.species-breadcrumb{padding:15px 0;color:var(--muted);font-size:12px}
+.species-breadcrumb a{color:var(--forest);font-weight:700}
+.species-detail-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.species-detail-card{background:var(--paper);border:1px solid var(--line);border-radius:17px;padding:21px}
+.species-detail-card h2{font-size:17px;color:var(--forest);margin:0 0 9px}
+.species-detail-card p{font-size:14px;color:var(--muted);margin:0;line-height:1.65}
+.species-detail-card.wide{grid-column:1/-1}
+.species-evidence{background:#edf2e9;border:1px solid #dce7d9;color:#355e4c;border-radius:12px;padding:14px 16px;font-size:13px;margin-top:15px}
+.species-source{display:flex;flex-wrap:wrap;gap:10px;margin-top:17px}
+.species-source a{font-weight:800;font-size:13px}
+.species-scope{background:#fff8e9;border-left:4px solid var(--gold);padding:15px 17px;border-radius:0 12px 12px 0;color:#705a36;font-size:13px;margin-top:17px}
+.species-note{color:var(--muted);font-size:12px;margin-top:18px}
+@media(max-width:900px){.documented-species-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:620px){.documented-species-grid,.species-detail-grid{grid-template-columns:1fr}.species-detail-card.wide{grid-column:auto}.documented-species-card{min-height:0}}

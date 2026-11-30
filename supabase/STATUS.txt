@@ -1,0 +1,3 @@
+ESTADO: Esquema SQL preparado, todavía no ejecutado en un proyecto Supabase real.
+La interfaz sigue usando localStorage hasta completar la configuración y la integración.
+No solicitar ni compartir claves secretas por chat.

@@ -1,0 +1,9 @@
+Guía Digital de Fauna del Táchira
+Versión: 8 - Integración web con Supabase
+Fecha: 2026-11-30
+Base: versión multipágina v6 + conexión Supabase JS v2
+Incluye: autenticación de equipo, perfiles, consulta compartida, alta de observaciones,
+moderación administrativa, exportación CSV/JSON e importación de respaldos.
+Pruebas estáticas: JavaScript sin errores de sintaxis; 33 HTML; enlaces locales completos;
+IDs requeridos de formulario presentes; configuración con Project URL y publishable key.
+Pendiente de prueba manual: inicio de sesión real, inserción en proyecto y revisión RPC.

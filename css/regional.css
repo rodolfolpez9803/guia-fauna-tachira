@@ -1,0 +1,6 @@
+/* Tarjetas de inventarios y fuentes regionales del Táchira. */
+.regional-grid { align-items:stretch; }
+.regional-card { min-height:230px; }
+.regional-card p { line-height:1.65; }
+.regional-number { line-height:1.5; }
+.regional-note { line-height:1.6; }

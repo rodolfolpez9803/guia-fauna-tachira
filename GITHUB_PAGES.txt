@@ -1,0 +1,28 @@
+PUBLICACIÓN EN GITHUB PAGES
+
+Repositorio sugerido: guia-fauna-tachira
+Usuario GitHub vinculado: rodolfolpez9803
+
+PASOS
+1. Crea un repositorio vacío en https://github.com/new
+2. Nombre: guia-fauna-tachira
+3. Visibilidad: Public (necesaria para Pages en GitHub Free).
+4. No marques Add a README, .gitignore o license.
+5. Usa GitHub Desktop para clonar el repositorio vacío.
+6. Copia TODO el contenido de esta carpeta dentro de la carpeta clonada.
+   IMPORTANTE: index.html debe quedar en la raíz del repositorio.
+7. En GitHub Desktop, escribe el resumen "Publicar guía educativa de fauna del Táchira".
+8. Haz Commit to main y luego Push origin.
+9. En GitHub: Settings > Pages > Deploy from a branch > main > /(root) > Save.
+10. Abre la URL pública que aparece en Settings > Pages.
+
+CONFIGURACIÓN DE SUPABASE
+Authentication > URL Configuration:
+- Site URL: URL pública completa del sitio, terminada en /.
+- Redirect URLs: agrega la URL del sitio y el patrón
+  https://rodolfolpez9803.github.io/guia-fauna-tachira/**
+- Para pruebas locales: http://localhost:8000/**
+
+SEGURIDAD
+La publishable key que aparece en js/supabase-config.js puede estar en el cliente.
+No subas sb_secret_, service_role, contraseñas ni tokens privados.

@@ -1,0 +1,17 @@
+MODELO DE DATOS — RESUMEN
+
+profiles (1) ---- (N) observations [submitted_by]
+profiles (1) ---- (N) observations [reviewed_by]
+fauna_groups (1) ---- (N) species
+fauna_groups (1) ---- (N) observations
+species (N) ---- (N) sources [species_sources]
+species (1) ---- (N) observations [species_id opcional]
+localities (1) ---- (N) observations [locality_id opcional]
+observations (1) ---- (N) observation_photos
+profiles (1) ---- (N) localities [created_by]
+profiles (1) ---- (N) observation_photos [uploaded_by]
+
+Nota: los usuarios se autentican en auth.users de Supabase. La tabla profiles
+amplía ese usuario con display_name, role e is_active.
+
+Los registros de observación no guardan coordenadas GPS ni direcciones de vivienda.

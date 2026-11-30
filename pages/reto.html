@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Cuestionario educativo para repasar los mensajes de la guía.">
+  <meta name="theme-color" content="#173f35">
+  <title>Mini reto ecológico | Guía de fauna</title>
+  <link rel="stylesheet" href="../css/estilos.css">
+<link rel="stylesheet" href="../css/formularios.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="container nav">
+    <a class="brand" href="../index.html"><span class="brand-mark">🌿</span><span>Fauna cercana<small>Guía educativa · Táchira</small></span></a>
+    <button class="menu-toggle" id="menuToggle" type="button" aria-label="Abrir menú" aria-expanded="false">☰</button>
+    <nav class="nav-links" id="navLinks" aria-label="Navegación principal"><a href="../index.html">Inicio</a><a href="../pages/fauna.html">Explorar fauna</a><a href="../pages/tachira.html">Táchira</a><a href="../pages/especies.html">Especies</a><a href="../pages/galeria.html">Fotografías</a><a href="../pages/observaciones.html">Registrar</a><a href="../pages/seguridad.html">Cómo actuar</a><a href="../pages/mitos.html">Mitos</a><a href="../pages/reto.html" class="is-active" aria-current="page">Mini reto</a><a href="../pages/proyecto.html">Proyecto</a><a href="../pages/referencias.html">Referencias</a></nav>
+  </div>
+</header>
+<main>
+<section id="reto">
+<div class="container quiz-wrap">
+<div class="quiz-intro"><div class="kicker" style="color:#d6e5c9">Comprueba lo aprendido</div><h2>Pequeño reto ecológico</h2><p>Responde estas preguntas para comprobar cuánto aprendiste sobre los animales que comparten nuestros espacios.</p><p style="font-size:13px">La finalidad es aprender, no memorizar nombres difíciles.</p></div>
+<div class="quiz-card">
+<form id="quizForm">
+<div class="question"><h3>1. ¿Por qué los tuqueques y otras lagartijas pueden ser beneficiosos cerca de casa?</h3><label class="option"><input name="q1" type="radio" value="a"/> Porque se alimentan de insectos.</label><label class="option"><input name="q1" type="radio" value="b"/> Porque construyen nidos en los techos.</label></div>
+<div class="question"><h3>2. Si encuentras una serpiente que no reconoces, ¿qué debes hacer?</h3><label class="option"><input name="q2" type="radio" value="a"/> Acercarte para ver si es venenosa.</label><label class="option"><input name="q2" type="radio" value="b"/> Mantener distancia y pedir ayuda especializada.</label></div>
+<div class="question"><h3>3. ¿Todos los murciélagos se alimentan de sangre?</h3><label class="option"><input name="q3" type="radio" value="a"/> Sí, todos.</label><label class="option"><input name="q3" type="radio" value="b"/> No. Según la especie, pueden comer insectos, frutos o alimentarse de néctar.</label></div>
+<div class="question"><h3>4. ¿Qué debemos hacer ante un animal silvestre desconocido?</h3><label class="option"><input name="q4" type="radio" value="a"/> Evitar tocarlo y observarlo desde una distancia segura.</label><label class="option"><input name="q4" type="radio" value="b"/> Intentar atraparlo para identificarlo.</label></div>
+<button class="btn btn-green" type="submit">Comprobar respuestas</button>
+<div aria-live="polite" class="quiz-result" id="quizResult" role="status"></div>
+</form>
+</div>
+</div>
+</section>
+</main>
+<footer><div class="container footer-inner"><span>«Cada especie tiene un lugar y una función en el ecosistema».</span><span class="team">Guía educativa · Ingeniería en Informática · UNELLEZ · Estado Táchira</span><a href="../pages/referencias.html">Fuentes y créditos</a></div></footer>
+<script src="../js/navegacion.js" defer></script>
+<script src="../js/reto.js" defer></script>
+</body>
+</html>

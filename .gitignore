@@ -1,0 +1,15 @@
+# Variables y secretos locales
+.env
+.env.*
+!.env.example
+*.local
+
+# Sistema operativo / editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Logs y temporales
+*.log
+*.tmp

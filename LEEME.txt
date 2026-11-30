@@ -1,0 +1,66 @@
+GUÍA DIGITAL INTERACTIVA · FAUNA DEL TÁCHIRA
+============================================
+
+Versión multipágina conectada a Supabase.
+
+ESTRUCTURA
+----------
+index.html                 Portada
+pages/                     Secciones del sitio
+fichas/                    Nueve fichas generales por grupo de fauna
+especies/                  Fichas de especies documentadas
+css/                       Hojas de estilo separadas
+js/                        Scripts independientes por función
+assets/                    Ilustraciones locales
+supabase/                  Migración SQL, pruebas y documentación
+
+CÓMO ABRIR EN WINDOWS
+---------------------
+1. Extrae el ZIP completo.
+2. Abre la carpeta en Visual Studio Code.
+3. Ejecuta INICIAR.bat o usa Live Server.
+4. Para probar el registro compartido, abre pages/observaciones.html.
+
+La página debe servirse por HTTP (localhost o alojamiento web). No abras los HTML
+mediante file:// para probar autenticación.
+
+CONEXIÓN SUPABASE
+-----------------
+- js/supabase-config.js contiene la Project URL y la publishable key.
+- La publishable key está diseñada para el navegador; es pública.
+- Nunca coloques sb_secret_, service_role ni la contraseña PostgreSQL en el cliente.
+- El cliente se carga desde jsDelivr: @supabase/supabase-js v2.
+- La página de observaciones permite iniciar sesión, guardar registros compartidos,
+  consultar el trabajo del equipo, exportar CSV/JSON e importar respaldos locales.
+- La autenticación de la guía no tiene registro público: el administrador invita
+  integrantes desde Supabase → Authentication → Users.
+- Se requiere conexión a Internet para Supabase y para cargar la biblioteca CDN.
+
+PRIVACIDAD
+----------
+- Solo perfiles activos (member o admin) pueden consultar las observaciones.
+- Los miembros pueden enviar observaciones; sus registros nuevos quedan pendientes.
+- El administrador puede aprobar, solicitar correcciones o rechazar registros.
+- Evita direcciones exactas, coordenadas de casas y datos personales.
+- Las fotografías de evidencia aún no se suben desde la interfaz; el bucket privado
+  está preparado para una futura etapa.
+
+DOCUMENTACIÓN
+-------------
+Consulta supabase/README.md y supabase/INTEGRACION_WEB.md para detalles de las
+políticas, tablas y pruebas. La migración inicial ya fue ejecutada y verificada por
+el equipo; no la vuelvas a ejecutar como parte del uso normal.
+
+TECNOLOGÍAS
+-----------
+HTML5, CSS3, JavaScript nativo, Supabase JS v2 y PostgreSQL.
+
+VERSIÓN 8 · INTEGRACIÓN SUPABASE
+---------------------------------
+La página pages/observaciones.html ya utiliza Supabase para el acceso del equipo
+ y para sincronizar observaciones en PostgreSQL. Los integrantes deben ser invitados
+por el administrador desde Supabase Authentication → Users. No hay alta pública.
+La interfaz administrativa permite revisar observaciones mediante la función SQL
+review_observation. La clave incluida en js/supabase-config.js es una publishable key,
+por lo que está diseñada para el navegador; la seguridad depende de las políticas RLS.
+Consulta supabase/INTEGRACION_WEB.md antes de publicar el sitio.

@@ -1,0 +1,37 @@
+/* Autenticación y estado de sincronización con Supabase. */
+.connection-panel,.auth-panel,.cloud-workspace { background:#fff; border:1px solid var(--line,#dfe7df); border-radius:18px; padding:clamp(18px,3vw,28px); box-shadow:0 8px 24px rgba(23,63,53,.055); }
+.connection-panel { margin:22px 0; display:flex; gap:12px; align-items:flex-start; }
+.connection-panel .connection-dot { width:11px; height:11px; flex:0 0 11px; border-radius:50%; margin-top:6px; background:#d6a13b; }
+.connection-panel[data-state="ok"] .connection-dot { background:#2c8b61; }
+.connection-panel[data-state="error"] .connection-dot { background:#bb4545; }
+.connection-panel p { margin:0; }
+.auth-panel { max-width:760px; margin:22px auto 32px; }
+.auth-panel h2,.cloud-workspace h2 { margin-top:0; }
+.auth-panel form { display:grid; gap:14px; max-width:520px; }
+.auth-panel label { display:grid; gap:6px; font-weight:650; color:var(--ink,#26342b); }
+.auth-panel input { width:100%; min-height:44px; border:1px solid #cfd9ce; border-radius:10px; padding:10px 12px; font:inherit; background:#fff; color:#26342b; }
+.auth-panel input:focus { outline:3px solid rgba(72,122,85,.16); border-color:var(--leaf,#477b55); }
+.auth-actions { display:flex; flex-wrap:wrap; gap:10px; align-items:center; }
+.auth-note,.cloud-note { color:var(--muted,#68766d); font-size:.92rem; line-height:1.55; }
+.auth-message { margin-top:14px; padding:11px 13px; border-radius:10px; background:#f1f5ee; color:#314b38; line-height:1.5; }
+.auth-message[data-kind="error"] { background:#fff0ed; color:#8b3028; }
+.auth-message[data-kind="success"] { background:#eaf6ee; color:#24583a; }
+.account-bar { display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:12px; margin-bottom:18px; padding-bottom:16px; border-bottom:1px solid #e3e9e2; }
+.account-identity { display:flex; flex-direction:column; gap:3px; }
+.account-identity strong { color:var(--ink,#26342b); }
+.account-identity span { color:var(--muted,#68766d); font-size:.9rem; }
+.role-pill,.review-pill { display:inline-flex; align-items:center; gap:5px; padding:4px 9px; border-radius:999px; background:#edf4eb; color:#315d3c; font-size:.78rem; font-weight:700; }
+.review-pill.pending { background:#fff4dc; color:#7e5b12; }
+.review-pill.approved { background:#e7f5eb; color:#27613b; }
+.review-pill.correction { background:#fff0df; color:#8a5219; }
+.review-pill.rejected { background:#fae8e8; color:#913c3c; }
+.cloud-workspace[hidden],.auth-panel [hidden] { display:none !important; }
+.observation-form button:disabled { opacity:.65; cursor:wait; }
+.cloud-record-actions { display:flex; flex-wrap:wrap; gap:7px; min-width:180px; }
+.cloud-record-actions button { border:1px solid #d6dfd5; border-radius:8px; padding:6px 9px; background:#fff; color:#314a38; cursor:pointer; font:inherit; font-size:.82rem; }
+.cloud-record-actions button:hover { background:#f1f6ef; }
+.cloud-record-actions .danger { color:#993b34; }
+.cloud-review-note { max-width:220px; color:var(--muted,#68766d); font-size:.8rem; }
+.cloud-empty { padding:24px; text-align:center; border:1px dashed #cbd8ca; border-radius:12px; color:var(--muted,#68766d); }
+.cloud-source-tag { color:#53745a; font-size:.75rem; font-weight:700; text-transform:uppercase; letter-spacing:.04em; }
+@media(max-width:650px) { .connection-panel { align-items:flex-start; } .cloud-record-actions { min-width:0; } .account-bar { align-items:flex-start; } }
