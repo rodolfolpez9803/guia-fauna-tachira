@@ -17,7 +17,7 @@ window.FAUNA_ANIMALS = [
     "regionalUrl": "https://www.inaturalist.org/places/tachira-ve"
   },
   {
-    "image": "aranas.webp",
+    "image": "aranas.png",
     "imageAlt": "Ilustración de una araña en su telaraña",
     "id": "aranas",
     "name": "Arañas",
@@ -54,7 +54,7 @@ window.FAUNA_ANIMALS = [
     "regionalUrl": "https://bibliofep.fundacionempresaspolar.org/media/1378335/gv_t7_c55_p128_241_tachira_lres_single_preview.pdf"
   },
   {
-    "image": "alacranes.webp",
+    "image": "alacranes.png",
     "imageAlt": "Ilustración de un alacrán",
     "id": "alacranes",
     "name": "Alacranes o escorpiones",
