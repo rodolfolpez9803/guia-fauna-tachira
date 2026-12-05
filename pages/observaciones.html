@@ -1,154 +1,400 @@
 <!doctype html>
 <html lang="es">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Registro compartido de observaciones de fauna del equipo de educación ambiental en Táchira.">
-  <meta name="theme-color" content="#173f35">
-  <title>Registro compartido | Guía de fauna del Táchira</title>
-  <link rel="stylesheet" href="../css/estilos.css">
-  <link rel="stylesheet" href="../css/formularios.css">
-  <link rel="stylesheet" href="../css/supabase.css">
-</head>
-<body>
-<header class="topbar">
-  <div class="container nav">
-    <a class="brand" href="../index.html"><span class="brand-mark">🌿</span><span>Fauna cercana<small>Guía educativa · Táchira</small></span></a>
-    <button class="menu-toggle" id="menuToggle" type="button" aria-label="Abrir menú" aria-expanded="false">☰</button>
-    <nav class="nav-links" id="navLinks" aria-label="Navegación principal">
-      <a href="../index.html">Inicio</a><a href="fauna.html">Explorar fauna</a><a href="tachira.html">Táchira</a><a href="especies.html">Especies</a><a href="galeria.html">Fotografías</a><a href="observaciones.html" class="is-active" aria-current="page">Registrar</a><a href="seguridad.html">Cómo actuar</a><a href="mitos.html">Mitos</a><a href="reto.html">Mini reto</a><a href="proyecto.html">Proyecto</a></nav>
-  </div>
-</header>
-<main>
-  <section class="page-banner"><div class="container"><div class="kicker">Herramienta para el diagnóstico</div><h1>Registro compartido de observaciones</h1><p>Los integrantes del equipo pueden registrar observaciones reales y consultar los aportes compartidos. Registra únicamente lo que hayas observado y mantén distancia de los animales.</p></div></section>
-  <section class="observation-section" id="registro">
-    <div class="container">
-    
-
-      <section class="auth-panel" id="authPanel" aria-labelledby="authTitle">
-        <div class="kicker">Acceso del equipo</div>
-        <h2 id="authTitle">Iniciar sesión</h2>
-        <p>Utiliza la cuenta que te haya invitado el administrador de la guía. Las cuentas se crean desde Supabase; esta página no ofrece registro público.</p>
-        <form id="teamLoginForm">
-          <label for="teamEmail">Correo electrónico
-            <input id="teamEmail" type="email" autocomplete="username" maxlength="254" placeholder="nombre@correo.com" required>
-          </label>
-          <label for="teamPassword">Contraseña
-            <input id="teamPassword" type="password" autocomplete="current-password" minlength="6" required>
-          </label>
-          <div class="auth-actions"><button class="btn btn-green" type="submit">Iniciar sesión</button></div>
-        </form>
-        <div class="auth-message" id="loginStatus" role="status" aria-live="polite" hidden></div>
-        <p class="auth-note">Si todavía no tienes una cuenta, solicita al administrador que te envíe una invitación desde Authentication → Users en Supabase.</p>
-      </section>
-
-      <section class="cloud-workspace" id="cloudWorkspace" hidden aria-labelledby="workspaceTitle">
-        <div class="account-bar" id="accountBar" hidden>
-          <div class="account-identity"><strong id="teamUserName">Integrante</strong><span id="teamUserEmail"></span><span class="role-pill" id="teamRoleBadge">Integrante</span></div>
-          <div class="auth-actions"><button class="btn btn-soft" id="refreshObservations" type="button">Actualizar registros</button><button class="btn btn-dark" id="signOutButton" type="button">Cerrar sesión</button></div>
-        </div>
-        <div class="section-head">
-          <div><div class="kicker">Datos compartidos del equipo</div><h2 id="workspaceTitle">Registra una observación</h2></div>
-          <p>Los registros se guardan en PostgreSQL mediante Supabase. Los demás integrantes activos pueden consultarlos y el administrador puede revisarlos.</p>
-        </div>
-        <div class="observation-layout">
-          <form class="observation-form" id="observationForm">
-            <div class="form-grid">
-              <label>Fecha de observación<input id="obsDate" required type="date"></label>
-              <label>Grupo de animal
-                <select id="obsGroup" required>
-                  <option value="no_identificado">No identificado / No estoy seguro</option>
-                  <option value="lagartijas">Tuqueque u otra lagartija</option>
-                  <option value="aranas">Araña</option>
-                  <option value="anfibios">Sapo o rana</option>
-                  <option value="alacranes">Alacrán o escorpión</option>
-                  <option value="zarigueyas">Rabipelado o zarigüeya</option>
-                  <option value="murcielagos">Murciélago</option>
-                  <option value="serpientes">Serpiente o culebra</option>
-                  <option value="polinizadores">Abeja, avispa o mariposa</option>
-                  <option value="aves">Ave</option>
-                </select>
-              </label>
-              <label>Localidad general<input id="obsPlace" maxlength="90" placeholder="Ej.: sector, comunidad o parroquia" required type="text"></label>
-              <label>Ambiente
-                <select id="obsHabitat" required>
-                  <option value="vivienda_interior">Vivienda (interior)</option>
-                  <option value="patio_jardin">Patio o jardín</option>
-                  <option value="calle_urbana">Calle o zona urbana</option>
-                  <option value="zona_verde_quebrada">Zona verde o quebrada</option>
-                  <option value="area_rural_agricola">Área rural o agrícola</option>
-                  <option value="otro">Otro</option>
-                </select>
-              </label>
-              <label>Cantidad aproximada<input id="obsCount" max="999" min="1" required type="number" value="1"></label>
-              <label>Qué estaba haciendo
-                <select id="obsBehavior">
-                  <option value="presente">Solo estaba presente</option>
-                  <option value="alimentandose">Alimentándose</option>
-                  <option value="reposo_refugio">En reposo o refugio</option>
-                  <option value="desplazandose">Desplazándose</option>
-                  <option value="nido_colonia">En un nido o colonia</option>
-                  <option value="no_determinado">No se pudo determinar</option>
-                  <option value="otro">Otro</option>
-                </select>
-              </label>
-              <label>Tipo de evidencia
-                <select id="obsEvidence">
-                  <option value="observacion_directa">Observación directa</option>
-                  <option value="fotografia">Fotografía tomada a distancia</option>
-                  <option value="audio_canto">Audio o canto</option>
-                  <option value="rastro_indirecto">Rastro o señal indirecta</option>
-                  <option value="tercero_por_verificar">Registro de otra persona (por verificar)</option>
-                </select>
-              </label>
-              <label>Nivel de identificación
-                <select id="obsIdLevel">
-                  <option value="grupo">Solo se reconoce el grupo animal</option>
-                  <option value="nombre_comun_tentativo">Nombre común tentativo, sin confirmar</option>
-                  <option value="especie_contrastada">Identificación contrastada con fuente fiable o persona experta</option>
-                </select>
-              </label>
-              <label class="full-field">Nombre común o científico (opcional)<input id="obsTentativeName" maxlength="160" placeholder="Escribe un nombre solo si tienes una referencia; puedes dejarlo vacío"></label>
-              <label class="full-field">Descripción breve<textarea id="obsNotes" maxlength="1500" placeholder="Describe lo observado desde una distancia segura. No inventes el nombre de la especie." rows="3"></textarea></label>
-            </div>
-            <div class="observation-actions">
-              <button class="btn btn-green" type="submit">Guardar en la base de datos</button>
-              <button class="btn btn-soft" id="exportObservations" type="button">Exportar CSV</button>
-              <button class="btn btn-soft" id="exportObservationsJson" type="button">Exportar respaldo JSON</button>
-              <label class="btn btn-soft import-label" for="importObservationsFile">Importar respaldo JSON</label>
-              <input accept="application/json,.json" hidden id="importObservationsFile" type="file">
-              <button class="btn btn-soft" id="importLegacyLocal" type="button">Transferir registros locales antiguos</button>
-            </div>
-            <p class="privacy-note"><strong>Privacidad:</strong> las observaciones se comparten entre integrantes activos del equipo. Registra solo localidades generales; no incluyas direcciones exactas, coordenadas de viviendas ni datos personales. No te acerques ni manipules al animal para obtener información.</p>
-            <div class="quiz-result" id="obsStatus" role="status" aria-live="polite" style="display:none"></div>
-          </form>
-          <aside class="observation-summary">
-            <div class="summary-number" id="obsCountLabel">0</div>
-            <h3>Observaciones compartidas</h3>
-            <p>Este total y los gráficos se calculan con los registros recuperados desde Supabase, no solo con los datos de este dispositivo.</p>
-          </aside>
-        </div>
-        <div class="observation-charts" id="obsCharts" hidden>
-          <div class="observation-chart-card"><h3>Observaciones por grupo animal</h3><div class="stats-bars" id="obsGroupStats"></div></div>
-          <div class="observation-chart-card"><h3>Observaciones por ambiente</h3><div class="stats-bars" id="obsHabitatStats"></div></div>
-          <div class="observation-chart-card"><h3>Nivel de identificación</h3><div class="stats-bars" id="obsIdStats"></div></div>
-          <p class="chart-caption">Los gráficos se actualizan con la información compartida almacenada en la base de datos.</p>
-        </div>
-        <div class="observation-table-wrap" id="observationTableWrap" hidden>
-          <h3>Registros del equipo</h3>
-          <div class="table-scroll"><table class="observation-table"><thead><tr><th>Fecha</th><th>Grupo</th><th>Localidad</th><th>Ambiente</th><th>Evidencia</th><th>Identificación</th><th>Cantidad</th><th>Revisión y acciones</th></tr></thead><tbody id="observationRows"></tbody></table></div>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Registro compartido de observaciones de fauna del equipo de educación ambiental en Táchira."
+    />
+    <meta name="theme-color" content="#173f35" />
+    <title>Registro compartido | Guía de fauna del Táchira</title>
+    <link rel="stylesheet" href="../css/estilos.css" />
+    <link rel="stylesheet" href="../css/formularios.css" />
+    <link rel="stylesheet" href="../css/supabase.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="container nav">
+        <a class="brand" href="../index.html"
+          ><span class="brand-mark">🌿</span
+          ><span>Fauna cercana<small>Guía educativa · Táchira</small></span></a
+        >
+        <button
+          class="menu-toggle"
+          id="menuToggle"
+          type="button"
+          aria-label="Abrir menú"
+          aria-expanded="false"
+        >
+          ☰
+        </button>
+        <nav class="nav-links" id="navLinks" aria-label="Navegación principal">
+          <a href="../index.html">Inicio</a
+          ><a href="fauna.html">Explorar fauna</a
+          ><a href="tachira.html">Táchira</a><a href="especies.html">Especies</a
+          ><a href="galeria.html">Fotografías</a
+          ><a href="observaciones.html" class="is-active" aria-current="page"
+            >Registrar</a
+          ><a href="seguridad.html">Cómo actuar</a><a href="mitos.html">Mitos</a
+          ><!--<a href="reto.html">Mini reto</a>--><a href="proyecto.html">Proyecto</a>
+        </nav>
+      </div>
+    </header>
+    <main>
+      <section class="page-banner">
+        <div class="container">
+          <div class="kicker">Herramienta para el diagnóstico</div>
+          <h1>Registro compartido de observaciones</h1>
+          <p>
+            Los integrantes del equipo pueden registrar observaciones reales y
+            consultar los aportes compartidos. Registra únicamente lo que hayas
+            observado y mantén distancia de los animales.
+          </p>
         </div>
       </section>
-    </div>
-  </section>
-</main>
-<footer><div class="container footer-inner"><span>«Cada especie tiene un lugar y una función en el ecosistema».</span><span class="team">Guía educativa · Ingeniería en Informática · UNELLEZ · Estado Táchira</span><a href="referencias.html">Fuentes y créditos</a></div></footer>
+      <section class="observation-section" id="registro">
+        <div class="container">
+          <section
+            class="auth-panel"
+            id="authPanel"
+            aria-labelledby="authTitle"
+          >
+            <div class="kicker">Acceso del equipo</div>
+            <h2 id="authTitle">Iniciar sesión</h2>
+            <p>
+              Utiliza la cuenta que te haya invitado el administrador de la
+              guía. Las cuentas se crean desde Supabase; esta página no ofrece
+              registro público.
+            </p>
+            <form id="teamLoginForm">
+              <label for="teamEmail"
+                >Correo electrónico
+                <input
+                  id="teamEmail"
+                  type="email"
+                  autocomplete="username"
+                  maxlength="254"
+                  placeholder="nombre@correo.com"
+                  required
+                />
+              </label>
+              <label for="teamPassword"
+                >Contraseña
+                <input
+                  id="teamPassword"
+                  type="password"
+                  autocomplete="current-password"
+                  minlength="6"
+                  required
+                />
+              </label>
+              <div class="auth-actions">
+                <button class="btn btn-green" type="submit">
+                  Iniciar sesión
+                </button>
+              </div>
+            </form>
+            <div
+              class="auth-message"
+              id="loginStatus"
+              role="status"
+              aria-live="polite"
+              hidden
+            ></div>
+            <p class="auth-note">
+              Si todavía no tienes una cuenta, solicita al administrador que te
+              envíe una invitación desde Authentication → Users en Supabase.
+            </p>
+          </section>
 
-<!-- Supabase JS v2 se carga desde CDN. Requiere Internet para autenticación y sincronización. -->
-<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
-<script src="../js/supabase-config.js"></script>
-<script src="../js/supabase-client.js"></script>
-<script src="../js/navegacion.js" defer></script>
-<script src="../js/observaciones.js" defer></script>
-</body>
+          <section
+            class="cloud-workspace"
+            id="cloudWorkspace"
+            hidden
+            aria-labelledby="workspaceTitle"
+          >
+            <div class="account-bar" id="accountBar" hidden>
+              <div class="account-identity">
+                <strong id="teamUserName">Integrante</strong
+                ><span id="teamUserEmail"></span
+                ><span class="role-pill" id="teamRoleBadge">Integrante</span>
+              </div>
+              <div class="auth-actions">
+                <button
+                  class="btn btn-soft"
+                  id="refreshObservations"
+                  type="button"
+                >
+                  Actualizar registros</button
+                ><button class="btn btn-dark" id="signOutButton" type="button">
+                  Cerrar sesión
+                </button>
+              </div>
+            </div>
+            <div class="section-head">
+              <div>
+                <div class="kicker">Datos compartidos del equipo</div>
+                <h2 id="workspaceTitle">Registra una observación</h2>
+              </div>
+              <p>
+                Los registros se guardan en PostgreSQL mediante Supabase. Los
+                demás integrantes activos pueden consultarlos y el administrador
+                puede revisarlos.
+              </p>
+            </div>
+            <div class="observation-layout">
+              <form class="observation-form" id="observationForm">
+                <div class="form-grid">
+                  <label
+                    >Fecha de observación<input
+                      id="obsDate"
+                      required
+                      type="date"
+                  /></label>
+                  <label
+                    >Grupo de animal
+                    <select id="obsGroup" required>
+                      <option value="no_identificado">
+                        No identificado / No estoy seguro
+                      </option>
+                      <option value="lagartijas">
+                        Tuqueque u otra lagartija
+                      </option>
+                      <option value="aranas">Araña</option>
+                      <option value="anfibios">Sapo o rana</option>
+                      <option value="alacranes">Alacrán o escorpión</option>
+                      <option value="zarigueyas">Rabipelado o zarigüeya</option>
+                      <option value="murcielagos">Murciélago</option>
+                      <option value="serpientes">Serpiente o culebra</option>
+                      <option value="polinizadores">
+                        Abeja, avispa o mariposa
+                      </option>
+                      <option value="aves">Ave</option>
+                    </select>
+                  </label>
+                  <label
+                    >Localidad general<input
+                      id="obsPlace"
+                      maxlength="90"
+                      placeholder="Ej.: sector, comunidad o parroquia"
+                      required
+                      type="text"
+                  /></label>
+                  <label
+                    >Ambiente
+                    <select id="obsHabitat" required>
+                      <option value="vivienda_interior">
+                        Vivienda (interior)
+                      </option>
+                      <option value="patio_jardin">Patio o jardín</option>
+                      <option value="calle_urbana">Calle o zona urbana</option>
+                      <option value="zona_verde_quebrada">
+                        Zona verde o quebrada
+                      </option>
+                      <option value="area_rural_agricola">
+                        Área rural o agrícola
+                      </option>
+                      <option value="otro">Otro</option>
+                    </select>
+                  </label>
+                  <label
+                    >Cantidad aproximada<input
+                      id="obsCount"
+                      max="999"
+                      min="1"
+                      required
+                      type="number"
+                      value="1"
+                  /></label>
+                  <label
+                    >Qué estaba haciendo
+                    <select id="obsBehavior">
+                      <option value="presente">Solo estaba presente</option>
+                      <option value="alimentandose">Alimentándose</option>
+                      <option value="reposo_refugio">
+                        En reposo o refugio
+                      </option>
+                      <option value="desplazandose">Desplazándose</option>
+                      <option value="nido_colonia">En un nido o colonia</option>
+                      <option value="no_determinado">
+                        No se pudo determinar
+                      </option>
+                      <option value="otro">Otro</option>
+                    </select>
+                  </label>
+                  <label
+                    >Tipo de evidencia
+                    <select id="obsEvidence">
+                      <option value="observacion_directa">
+                        Observación directa
+                      </option>
+                      <option value="fotografia">
+                        Fotografía tomada a distancia
+                      </option>
+                      <option value="audio_canto">Audio o canto</option>
+                      <option value="rastro_indirecto">
+                        Rastro o señal indirecta
+                      </option>
+                      <option value="tercero_por_verificar">
+                        Registro de otra persona (por verificar)
+                      </option>
+                    </select>
+                  </label>
+                  <label
+                    >Nivel de identificación
+                    <select id="obsIdLevel">
+                      <option value="grupo">
+                        Solo se reconoce el grupo animal
+                      </option>
+                      <option value="nombre_comun_tentativo">
+                        Nombre común tentativo, sin confirmar
+                      </option>
+                      <option value="especie_contrastada">
+                        Identificación contrastada con fuente fiable o persona
+                        experta
+                      </option>
+                    </select>
+                  </label>
+                  <label class="full-field"
+                    >Nombre común o científico (opcional)<input
+                      id="obsTentativeName"
+                      maxlength="160"
+                      placeholder="Escribe un nombre solo si tienes una referencia; puedes dejarlo vacío"
+                  /></label>
+                  <label class="full-field"
+                    >Descripción breve<textarea
+                      id="obsNotes"
+                      maxlength="1500"
+                      placeholder="Describe lo observado desde una distancia segura. No inventes el nombre de la especie."
+                      rows="3"
+                    ></textarea>
+                  </label>
+                </div>
+                <div class="observation-actions">
+                  <button class="btn btn-green" type="submit">
+                    Guardar en la base de datos
+                  </button>
+                  <button
+                    class="btn btn-soft"
+                    id="exportObservations"
+                    type="button"
+                  >
+                    Exportar CSV
+                  </button>
+                  <button
+                    class="btn btn-soft"
+                    id="exportObservationsJson"
+                    type="button"
+                  >
+                    Exportar respaldo JSON
+                  </button>
+                  <label
+                    class="btn btn-soft import-label"
+                    for="importObservationsFile"
+                    >Importar respaldo JSON</label
+                  >
+                  <input
+                    accept="application/json,.json"
+                    hidden
+                    id="importObservationsFile"
+                    type="file"
+                  />
+                  <button
+                    class="btn btn-soft"
+                    id="importLegacyLocal"
+                    type="button"
+                  >
+                    Transferir registros locales antiguos
+                  </button>
+                </div>
+                <p class="privacy-note">
+                  <strong>Privacidad:</strong> las observaciones se comparten
+                  entre integrantes activos del equipo. Registra solo
+                  localidades generales; no incluyas direcciones exactas,
+                  coordenadas de viviendas ni datos personales. No te acerques
+                  ni manipules al animal para obtener información.
+                </p>
+                <div
+                  class="quiz-result"
+                  id="obsStatus"
+                  role="status"
+                  aria-live="polite"
+                  style="display: none"
+                ></div>
+              </form>
+              <aside class="observation-summary">
+                <div class="summary-number" id="obsCountLabel">0</div>
+                <h3>Observaciones compartidas</h3>
+                <p>
+                  Este total y los gráficos se calculan con los registros
+                  recuperados desde Supabase, no solo con los datos de este
+                  dispositivo.
+                </p>
+              </aside>
+            </div>
+            <div class="observation-charts" id="obsCharts" hidden>
+              <div class="observation-chart-card">
+                <h3>Observaciones por grupo animal</h3>
+                <div class="stats-bars" id="obsGroupStats"></div>
+              </div>
+              <div class="observation-chart-card">
+                <h3>Observaciones por ambiente</h3>
+                <div class="stats-bars" id="obsHabitatStats"></div>
+              </div>
+              <div class="observation-chart-card">
+                <h3>Nivel de identificación</h3>
+                <div class="stats-bars" id="obsIdStats"></div>
+              </div>
+              <p class="chart-caption">
+                Los gráficos se actualizan con la información compartida
+                almacenada en la base de datos.
+              </p>
+            </div>
+            <div
+              class="observation-table-wrap"
+              id="observationTableWrap"
+              hidden
+            >
+              <h3>Registros del equipo</h3>
+              <div class="table-scroll">
+                <table class="observation-table">
+                  <thead>
+                    <tr>
+                      <th>Fecha</th>
+                      <th>Grupo</th>
+                      <th>Localidad</th>
+                      <th>Ambiente</th>
+                      <th>Evidencia</th>
+                      <th>Identificación</th>
+                      <th>Cantidad</th>
+                      <th>Revisión y acciones</th>
+                    </tr>
+                  </thead>
+                  <tbody id="observationRows"></tbody>
+                </table>
+              </div>
+            </div>
+          </section>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <div class="container footer-inner">
+        <span
+          >«Cada especie tiene un lugar y una función en el ecosistema».</span
+        ><span class="team"
+          >Guía educativa · Ingeniería en Informática · UNELLEZ · Estado
+          Táchira</span
+        ><a href="referencias.html">Fuentes y créditos</a>
+      </div>
+    </footer>
+
+    <!-- Supabase JS v2 se carga desde CDN. Requiere Internet para autenticación y sincronización. -->
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="../js/supabase-config.js"></script>
+    <script src="../js/supabase-client.js"></script>
+    <script src="../js/navegacion.js" defer></script>
+    <script src="../js/observaciones.js" defer></script>
+  </body>
 </html>

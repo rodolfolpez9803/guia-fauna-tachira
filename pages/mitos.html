@@ -1,36 +1,164 @@
 <!doctype html>
 <html lang="es">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Mitos y realidades educativas para promover respeto hacia la fauna.">
-  <meta name="theme-color" content="#173f35">
-  <title>Mitos y realidades | Guía de fauna</title>
-  <link rel="stylesheet" href="../css/estilos.css">
-</head>
-<body>
-<header class="topbar">
-  <div class="container nav">
-    <a class="brand" href="../index.html"><span class="brand-mark">🌿</span><span>Fauna cercana<small>Guía educativa · Táchira</small></span></a>
-    <button class="menu-toggle" id="menuToggle" type="button" aria-label="Abrir menú" aria-expanded="false">☰</button>
-    <nav class="nav-links" id="navLinks" aria-label="Navegación principal"><a href="../index.html">Inicio</a><a href="../pages/fauna.html">Explorar fauna</a><a href="../pages/tachira.html">Táchira</a><a href="../pages/especies.html">Especies</a><a href="../pages/galeria.html">Fotografías</a><a href="../pages/observaciones.html">Registrar</a><a href="../pages/seguridad.html">Cómo actuar</a><a href="../pages/mitos.html" class="is-active" aria-current="page">Mitos</a><a href="../pages/reto.html">Mini reto</a><a href="../pages/proyecto.html">Proyecto</a></nav>
-  </div>
-</header>
-<main>
-<section class="page-banner"><div class="container"><div class="kicker">Informarse para convivir</div><h1>Mitos y realidades sobre la fauna cercana</h1><p>El miedo y las creencias equivocadas pueden provocar daños a los animales y exponer a las personas a situaciones de riesgo. Conocer mejor permite actuar con prudencia.</p></div></section>
-<section class="page-content"><div class="container"><div class="myth-grid">
-<article class="myth-card"><h2>Mito: todos los murciélagos se alimentan de sangre.</h2><p class="truth"><strong>Realidad:</strong> su alimentación depende de la especie. Hay murciélagos que consumen insectos, frutos o néctar, y también especies hematófagas. En cualquier caso, nunca deben tocarse ni manipularse.</p></article>
-<article class="myth-card"><h2>Mito: todas las serpientes son venenosas.</h2><p class="truth"><strong>Realidad:</strong> existe diversidad de serpientes y no todas representan el mismo riesgo. Sin embargo, no se debe intentar identificarlas acercándose, capturándolas o matándolas. Mantén distancia y pide ayuda especializada.</p></article>
-<article class="myth-card"><h2>Mito: todas las arañas son peligrosas.</h2><p class="truth"><strong>Realidad:</strong> muchas arañas cumplen una función depredadora sobre insectos. Algunas pueden tener importancia médica, así que la regla segura es no manipular arañas desconocidas.</p></article>
-<article class="myth-card"><h2>Mito: los tuqueques y lagartijas deben eliminarse cuando entran en casa.</h2><p class="truth"><strong>Realidad:</strong> pueden alimentarse de pequeños insectos y forman parte del entorno. Si aparece uno, evita golpearlo o aplicar sustancias; obsérvalo y permite que se retire sin manipularlo.</p></article>
-<article class="myth-card"><h2>Mito: los rabipelados son ratas gigantes.</h2><p class="truth"><strong>Realidad:</strong> son mamíferos marsupiales, no roedores. Pueden consumir frutos, insectos y otros alimentos. No deben alimentarse ni acorralarse; conviene asegurar la basura y mantener distancia.</p></article>
-<article class="myth-card"><h2>Mito: todos los insectos voladores son una amenaza.</h2><p class="truth"><strong>Realidad:</strong> abejas y mariposas participan en la polinización, y muchas avispas contribuyen al control de otros insectos. No molestes panales o nidos; solicita atención capacitada si están en zonas de tránsito.</p></article>
-<article class="myth-card"><h2>Mito: si un animal está quieto, se puede agarrar.</h2><p class="truth"><strong>Realidad:</strong> un animal quieto puede estar descansando, herido, asustado o enfermo. No lo toques, incluso si parece indefenso. Contacta personal especializado si necesita ayuda.</p></article>
-<article class="myth-card"><h2>Mito: una fotografía permite saber si un animal es peligroso.</h2><p class="truth"><strong>Realidad:</strong> una imagen, especialmente si no tiene detalle, no siempre permite una identificación fiable. No te acerques para fotografiar ni uses imágenes como sustituto de orientación profesional.</p></article>
-</div><div class="warning-box"><div>⚠️</div><div><strong>Recuerda:</strong><p>Conocer no significa tocar ni intentar capturar. La convivencia responsable comienza por mantener distancia, evitar daños y pedir ayuda cuando exista riesgo.</p></div></div></div></section>
-</main>
-<footer><div class="container footer-inner"><span>«Cada especie tiene un lugar y una función en el ecosistema».</span><span class="team">Guía educativa · Ingeniería en Informática · UNELLEZ · Estado Táchira</span><a href="../pages/referencias.html">Fuentes y créditos</a></div></footer>
-<script src="../js/navegacion.js" defer></script>
-
-</body>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Mitos y realidades educativas para promover respeto hacia la fauna."
+    />
+    <meta name="theme-color" content="#173f35" />
+    <title>Mitos y realidades | Guía de fauna</title>
+    <link rel="stylesheet" href="../css/estilos.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="container nav">
+        <a class="brand" href="../index.html"
+          ><span class="brand-mark">🌿</span
+          ><span>Fauna cercana<small>Guía educativa · Táchira</small></span></a
+        >
+        <button
+          class="menu-toggle"
+          id="menuToggle"
+          type="button"
+          aria-label="Abrir menú"
+          aria-expanded="false"
+        >
+          ☰
+        </button>
+        <nav class="nav-links" id="navLinks" aria-label="Navegación principal">
+          <a href="../index.html">Inicio</a
+          ><a href="../pages/fauna.html">Explorar fauna</a
+          ><a href="../pages/tachira.html">Táchira</a
+          ><a href="../pages/especies.html">Especies</a
+          ><a href="../pages/galeria.html">Fotografías</a
+          ><a href="../pages/observaciones.html">Registrar</a
+          ><a href="../pages/seguridad.html">Cómo actuar</a
+          ><a href="../pages/mitos.html" class="is-active" aria-current="page"
+            >Mitos</a
+          ><!--<a href="../pages/reto.html">Mini reto</a
+          >--><a href="../pages/proyecto.html">Proyecto</a>
+        </nav>
+      </div>
+    </header>
+    <main>
+      <section class="page-banner">
+        <div class="container">
+          <div class="kicker">Informarse para convivir</div>
+          <h1>Mitos y realidades sobre la fauna cercana</h1>
+          <p>
+            El miedo y las creencias equivocadas pueden provocar daños a los
+            animales y exponer a las personas a situaciones de riesgo. Conocer
+            mejor permite actuar con prudencia.
+          </p>
+        </div>
+      </section>
+      <section class="page-content">
+        <div class="container">
+          <div class="myth-grid">
+            <article class="myth-card">
+              <h2>Mito: todos los murciélagos se alimentan de sangre.</h2>
+              <p class="truth">
+                <strong>Realidad:</strong> su alimentación depende de la
+                especie. Hay murciélagos que consumen insectos, frutos o néctar,
+                y también especies hematófagas. En cualquier caso, nunca deben
+                tocarse ni manipularse.
+              </p>
+            </article>
+            <article class="myth-card">
+              <h2>Mito: todas las serpientes son venenosas.</h2>
+              <p class="truth">
+                <strong>Realidad:</strong> existe diversidad de serpientes y no
+                todas representan el mismo riesgo. Sin embargo, no se debe
+                intentar identificarlas acercándose, capturándolas o matándolas.
+                Mantén distancia y pide ayuda especializada.
+              </p>
+            </article>
+            <article class="myth-card">
+              <h2>Mito: todas las arañas son peligrosas.</h2>
+              <p class="truth">
+                <strong>Realidad:</strong> muchas arañas cumplen una función
+                depredadora sobre insectos. Algunas pueden tener importancia
+                médica, así que la regla segura es no manipular arañas
+                desconocidas.
+              </p>
+            </article>
+            <article class="myth-card">
+              <h2>
+                Mito: los tuqueques y lagartijas deben eliminarse cuando entran
+                en casa.
+              </h2>
+              <p class="truth">
+                <strong>Realidad:</strong> pueden alimentarse de pequeños
+                insectos y forman parte del entorno. Si aparece uno, evita
+                golpearlo o aplicar sustancias; obsérvalo y permite que se
+                retire sin manipularlo.
+              </p>
+            </article>
+            <article class="myth-card">
+              <h2>Mito: los rabipelados son ratas gigantes.</h2>
+              <p class="truth">
+                <strong>Realidad:</strong> son mamíferos marsupiales, no
+                roedores. Pueden consumir frutos, insectos y otros alimentos. No
+                deben alimentarse ni acorralarse; conviene asegurar la basura y
+                mantener distancia.
+              </p>
+            </article>
+            <article class="myth-card">
+              <h2>Mito: todos los insectos voladores son una amenaza.</h2>
+              <p class="truth">
+                <strong>Realidad:</strong> abejas y mariposas participan en la
+                polinización, y muchas avispas contribuyen al control de otros
+                insectos. No molestes panales o nidos; solicita atención
+                capacitada si están en zonas de tránsito.
+              </p>
+            </article>
+            <article class="myth-card">
+              <h2>Mito: si un animal está quieto, se puede agarrar.</h2>
+              <p class="truth">
+                <strong>Realidad:</strong> un animal quieto puede estar
+                descansando, herido, asustado o enfermo. No lo toques, incluso
+                si parece indefenso. Contacta personal especializado si necesita
+                ayuda.
+              </p>
+            </article>
+            <article class="myth-card">
+              <h2>
+                Mito: una fotografía permite saber si un animal es peligroso.
+              </h2>
+              <p class="truth">
+                <strong>Realidad:</strong> una imagen, especialmente si no tiene
+                detalle, no siempre permite una identificación fiable. No te
+                acerques para fotografiar ni uses imágenes como sustituto de
+                orientación profesional.
+              </p>
+            </article>
+          </div>
+          <div class="warning-box">
+            <div>⚠️</div>
+            <div>
+              <strong>Recuerda:</strong>
+              <p>
+                Conocer no significa tocar ni intentar capturar. La convivencia
+                responsable comienza por mantener distancia, evitar daños y
+                pedir ayuda cuando exista riesgo.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <div class="container footer-inner">
+        <span
+          >«Cada especie tiene un lugar y una función en el ecosistema».</span
+        ><span class="team"
+          >Guía educativa · Ingeniería en Informática · UNELLEZ · Estado
+          Táchira</span
+        ><a href="../pages/referencias.html">Fuentes y créditos</a>
+      </div>
+    </footer>
+    <script src="../js/navegacion.js" defer></script>
+  </body>
 </html>
