@@ -279,7 +279,7 @@
 .breadcrumb a { font-weight:750; }
 .ficha-hero { padding:34px 0 45px; background:linear-gradient(120deg,#e8f0e6,#f7f6ef); }
 .ficha-top { display:grid; grid-template-columns:minmax(250px,.78fr) 1.22fr; gap:34px; align-items:center; }
-.ficha-image { width:100%; max-height:370px; object-fit:scale-down; border-radius:24px; border:1px solid var(--line); box-shadow:var(--shadow); background:#edf2e9; }
+.ficha-image { width:100%; max-height:370px; object-fit:contain; border-radius:24px; border:1px solid var(--line); box-shadow:var(--shadow); background:#edf2e9; }
 .ficha-title { color:var(--forest); font-size:clamp(32px,4vw,48px); line-height:1.08; margin:10px 0 13px; }
 .ficha-summary { color:var(--muted); font-size:17px; max-width:700px; }
 .ficha-badge { display:inline-flex; border-radius:999px; padding:6px 11px; background:#e8f0e6; color:var(--forest); font-size:11px; font-weight:850; letter-spacing:.04em; text-transform:uppercase; }
