@@ -1,35 +1,181 @@
 <!doctype html>
 <html lang="es">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Ficha educativa sobre murciélagos: hábitat, función ecológica, riesgos y cómo actuar.">
-  <meta name="theme-color" content="#173f35">
-  <title>Murciélagos | Guía de fauna del Táchira</title>
-  <link rel="stylesheet" href="../css/estilos.css">
-<link rel="stylesheet" href="../css/fichas.css">
-</head>
-<body>
-<header class="topbar">
-  <div class="container nav">
-    <a class="brand" href="../index.html"><span class="brand-mark">🌿</span><span>Fauna cercana<small>Guía educativa · Táchira</small></span></a>
-    <button class="menu-toggle" id="menuToggle" type="button" aria-label="Abrir menú" aria-expanded="false">☰</button>
-    <nav class="nav-links" id="navLinks" aria-label="Navegación principal"><a href="../index.html">Inicio</a><a href="../pages/fauna.html" class="is-active" aria-current="page">Explorar fauna</a><a href="../pages/tachira.html">Táchira</a><a href="../pages/especies.html">Especies</a><a href="../pages/galeria.html">Fotografías</a><a href="../pages/observaciones.html">Registrar</a><a href="../pages/seguridad.html">Cómo actuar</a><a href="../pages/mitos.html">Mitos</a><a href="../pages/reto.html">Mini reto</a><a href="../pages/proyecto.html">Proyecto</a></nav>
-  </div>
-</header>
-<main>
-<div class="breadcrumb container"><a href="../index.html">Inicio</a> › <a href="../pages/fauna.html">Explorar fauna</a> › Murciélagos</div>
-<section class="ficha-hero"><div class="container ficha-top"><div><img class="ficha-image" src="../assets/murcielagos.png" alt="Ilustración de un murciélago colgado de una rama"><p class="form-help">Ilustración educativa del grupo; no sirve para identificar especies.</p></div><div><span class="ficha-badge">Alrededores y espacios verdes</span><h1 class="ficha-title">🦇 Murciélagos</h1><p class="ficha-summary">Depende de la especie: algunos consumen insectos, otros comen frutos o néctar. Pueden contribuir al control de insectos, dispersión de semillas o polinización.</p><p class="species-note"><a href="../pages/especies.html">Consultar murciélagos documentados en Táchira ↗</a></p><div class="page-actions"><a class="btn btn-dark" href="../pages/observaciones.html">Registrar observación</a><a class="btn btn-soft" href="../pages/seguridad.html">Recomendaciones de seguridad</a></div></div></div></section>
-<section class="page-content"><div class="container"><div class="ficha-detail-grid">
-<article class="ficha-panel"><h2>¿Dónde podemos encontrarlo?</h2><p>Árboles, aleros, techos y construcciones poco utilizadas que pueden servirles de refugio.</p></article>
-<article class="ficha-panel"><h2>Función ecológica</h2><p>Depende de la especie: algunos consumen insectos, otros comen frutos o néctar. Pueden contribuir al control de insectos, dispersión de semillas o polinización.</p></article>
-<article class="ficha-panel"><h2>¿Puede representar un riesgo?</h2><p>No todos se alimentan de sangre, pero el contacto directo debe evitarse por el riesgo de exposición a la rabia y otras lesiones.</p></article>
-<article class="ficha-panel"><h2>¿Cómo actuar?</h2><p>Nunca toques un murciélago, incluso si está en el suelo o parece muerto. Si hubo mordedura, arañazo o contacto directo que no permita descartar una exposición, lava de inmediato la zona con abundante agua y jabón durante al menos 15 minutos y busca evaluación médica urgente.</p></article>
-<article class="ficha-panel regional wide"><h2>¿Qué se ha documentado en Táchira?</h2><p>Un estudio de 2016 en Cueva Las Escaleras, Táchira, identificó cinco especies. El estudio se refiere a una cueva y no implica que esas especies vivan en techos o casas.</p><div class="species-label"><strong>Ejemplos citados en la fuente (no sirven para identificar un ejemplar):</strong></div><ul class="species-tags"><li>Anoura luismanueli</li><li>Carollia perspicillata</li><li>Artibeus amplus</li><li>Desmodus rotundus</li><li>Diphylla ecaudata</li></ul><a class="source-link" href="https://caves.org/wp-content/uploads/2022/05/JCKS-78-03-full.pdf" target="_blank" rel="noopener">Mérida, Fermin, Ramoni-Perazzi y Muñoz-Romo (2016), Journal of Cave and Karst Studies ↗</a></article>
-</div><div class="ficha-callout"><strong>Mensaje clave:</strong> No todos se alimentan de sangre. Nunca deben manipularse; evita todo contacto directo.<p class="form-help">La información es educativa. No manipules animales desconocidos ni utilices la ilustración para identificar un ejemplar. Ante mordeduras, picaduras o contacto de riesgo, busca orientación de los servicios de salud o personal especializado.</p></div><div class="page-actions"><a class="btn btn-dark" href="../pages/fauna.html">Volver a explorar fauna</a><a class="btn btn-soft" href="../pages/mitos.html">Mitos y realidades</a></div></div></section>
-</main>
-<footer><div class="container footer-inner"><span>«Cada especie tiene un lugar y una función en el ecosistema».</span><span class="team">Guía educativa · Ingeniería en Informática · UNELLEZ · Estado Táchira</span><a href="../pages/referencias.html">Fuentes y créditos</a></div></footer>
-<script src="../js/navegacion.js" defer></script>
-
-</body>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Ficha educativa sobre murciélagos: hábitat, función ecológica, riesgos y cómo actuar."
+    />
+    <meta name="theme-color" content="#173f35" />
+    <title>Murciélagos | Guía de fauna del Táchira</title>
+    <link rel="stylesheet" href="../css/estilos.css" />
+    <link rel="stylesheet" href="../css/fichas.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="container nav">
+        <a class="brand" href="../index.html"
+          ><span class="brand-mark">🌿</span
+          ><span>Fauna cercana<small>Guía educativa · Táchira</small></span></a
+        >
+        <button
+          class="menu-toggle"
+          id="menuToggle"
+          type="button"
+          aria-label="Abrir menú"
+          aria-expanded="false"
+        >
+          ☰
+        </button>
+        <nav class="nav-links" id="navLinks" aria-label="Navegación principal">
+          <a href="../index.html">Inicio</a
+          ><a href="../pages/fauna.html" class="is-active" aria-current="page"
+            >Explorar fauna</a
+          ><a href="../pages/tachira.html">Táchira</a
+          ><a href="../pages/especies.html">Especies</a
+          ><a href="../pages/galeria.html">Fotografías</a
+          ><a href="../pages/observaciones.html">Registrar</a
+          ><a href="../pages/seguridad.html">Cómo actuar</a
+          ><a href="../pages/mitos.html">Mitos</a
+          ><a href="../pages/reto.html">Mini reto</a
+          ><a href="../pages/proyecto.html">Proyecto</a>
+        </nav>
+      </div>
+    </header>
+    <main>
+      <div class="breadcrumb container">
+        <a href="../index.html">Inicio</a> ›
+        <a href="../pages/fauna.html">Explorar fauna</a> › Murciélagos
+      </div>
+      <section class="ficha-hero">
+        <div class="container ficha-top">
+          <div>
+            <img
+              class="ficha-image"
+              src="../assets/murcielagos.png"
+              alt="Ilustración de un murciélago colgado de una rama"
+            />
+          </div>
+          <div>
+            <span class="ficha-badge">Alrededores y espacios verdes</span>
+            <h1 class="ficha-title">🦇 Murciélagos</h1>
+            <p class="ficha-summary">
+              Depende de la especie: algunos consumen insectos, otros comen
+              frutos o néctar. Pueden contribuir al control de insectos,
+              dispersión de semillas o polinización.
+            </p>
+            <p class="species-note">
+              <a href="../pages/especies.html"
+                >Consultar murciélagos documentados en Táchira ↗</a
+              >
+            </p>
+            <div class="page-actions">
+              <a class="btn btn-dark" href="../pages/observaciones.html"
+                >Registrar observación</a
+              ><a class="btn btn-soft" href="../pages/seguridad.html"
+                >Recomendaciones de seguridad</a
+              >
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="page-content">
+        <div class="container">
+          <div class="ficha-detail-grid">
+            <article class="ficha-panel">
+              <h2>¿Dónde podemos encontrarlo?</h2>
+              <p>
+                Árboles, aleros, techos y construcciones poco utilizadas que
+                pueden servirles de refugio.
+              </p>
+            </article>
+            <article class="ficha-panel">
+              <h2>Función ecológica</h2>
+              <p>
+                Depende de la especie: algunos consumen insectos, otros comen
+                frutos o néctar. Pueden contribuir al control de insectos,
+                dispersión de semillas o polinización.
+              </p>
+            </article>
+            <article class="ficha-panel">
+              <h2>¿Puede representar un riesgo?</h2>
+              <p>
+                No todos se alimentan de sangre, pero el contacto directo debe
+                evitarse por el riesgo de exposición a la rabia y otras
+                lesiones.
+              </p>
+            </article>
+            <article class="ficha-panel">
+              <h2>¿Cómo actuar?</h2>
+              <p>
+                Nunca toques un murciélago, incluso si está en el suelo o parece
+                muerto. Si hubo mordedura, arañazo o contacto directo que no
+                permita descartar una exposición, lava de inmediato la zona con
+                abundante agua y jabón durante al menos 15 minutos y busca
+                evaluación médica urgente.
+              </p>
+            </article>
+            <article class="ficha-panel regional wide">
+              <h2>¿Qué se ha documentado en Táchira?</h2>
+              <p>
+                Un estudio de 2016 en Cueva Las Escaleras, Táchira, identificó
+                cinco especies. El estudio se refiere a una cueva y no implica
+                que esas especies vivan en techos o casas.
+              </p>
+              <div class="species-label">
+                <strong
+                  >Ejemplos citados en la fuente (no sirven para identificar un
+                  ejemplar):</strong
+                >
+              </div>
+              <ul class="species-tags">
+                <li>Anoura luismanueli</li>
+                <li>Carollia perspicillata</li>
+                <li>Artibeus amplus</li>
+                <li>Desmodus rotundus</li>
+                <li>Diphylla ecaudata</li>
+              </ul>
+              <a
+                class="source-link"
+                href="https://caves.org/wp-content/uploads/2022/05/JCKS-78-03-full.pdf"
+                target="_blank"
+                rel="noopener"
+                >Mérida, Fermin, Ramoni-Perazzi y Muñoz-Romo (2016), Journal of
+                Cave and Karst Studies ↗</a
+              >
+            </article>
+          </div>
+          <div class="ficha-callout">
+            <strong>Mensaje clave:</strong> No todos se alimentan de sangre.
+            Nunca deben manipularse; evita todo contacto directo.
+            <p class="form-help">
+              La información es educativa. No manipules animales desconocidos ni
+              utilices la ilustración para identificar un ejemplar. Ante
+              mordeduras, picaduras o contacto de riesgo, busca orientación de
+              los servicios de salud o personal especializado.
+            </p>
+          </div>
+          <div class="page-actions">
+            <a class="btn btn-dark" href="../pages/fauna.html"
+              >Volver a explorar fauna</a
+            ><a class="btn btn-soft" href="../pages/mitos.html"
+              >Mitos y realidades</a
+            >
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <div class="container footer-inner">
+        <span
+          >«Cada especie tiene un lugar y una función en el ecosistema».</span
+        ><span class="team"
+          >Guía educativa · Ingeniería en Informática · UNELLEZ · Estado
+          Táchira</span
+        ><a href="../pages/referencias.html">Fuentes y créditos</a>
+      </div>
+    </footer>
+    <script src="../js/navegacion.js" defer></script>
+  </body>
 </html>
