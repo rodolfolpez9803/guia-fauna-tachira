@@ -1,45 +1,420 @@
 <!doctype html>
-<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Fichas individuales de especies con registros documentados en el estado Táchira."><meta name="theme-color" content="#173f35"><title>Especies documentadas en Táchira | Guía de fauna</title><link rel="stylesheet" href="../css/estilos.css"><link rel="stylesheet" href="../css/especies.css"></head><body>
-<header class="topbar"><div class="container nav">
-<a class="brand" href="../index.html"><span class="brand-mark">🌿</span><span>Fauna cercana<small>Guía educativa · Táchira</small></span></a>
-<button class="menu-toggle" id="menuToggle" type="button" aria-label="Abrir menú" aria-expanded="false">☰</button>
-<nav class="nav-links" id="navLinks" aria-label="Navegación principal"><a href="../index.html">Inicio</a><a href="../pages/fauna.html">Explorar fauna</a><a href="../pages/tachira.html">Táchira</a><a href="../pages/especies.html" class="is-active" aria-current="page">Especies</a><a href="../pages/galeria.html">Fotografías</a><a href="../pages/observaciones.html">Registrar</a><a href="../pages/seguridad.html">Cómo actuar</a><a href="../pages/mitos.html">Mitos</a><a href="../pages/reto.html">Mini reto</a><a href="../pages/proyecto.html">Proyecto</a></nav>
-</div></header>
-<main>
-<section class="page-banner"><div class="container"><div class="kicker">Registros regionales consultados</div><h1>Especies documentadas en Táchira</h1><p>Conoce ejemplos respaldados por listas oficiales, inventarios y publicaciones científicas. Cada ficha señala dónde se obtuvo el registro y qué permite afirmar la fuente.</p></div></section>
-<section class="page-content"><div class="container">
-<div class="regional-note species-intro"><strong>Importante:</strong> una especie documentada en el estado no necesariamente vive en cada municipio, patio o vivienda. Estas fichas complementan los nueve grupos educativos de la propuesta, pero no sustituyen la observación de campo del equipo ni permiten identificar un ejemplar encontrado en casa.</div>
-<div class="species-tools"><label for="speciesSearch">Buscar por nombre común, científico o localidad</label><input id="speciesSearch" type="search" placeholder="Ej. cristofué, Tityus, Río Frío..."><div class="species-filters" role="group" aria-label="Filtrar por grupo"><button class="filter-chip active" data-filter="todos" type="button">Todos</button><button class="filter-chip" data-filter="Aves" type="button">Aves</button><button class="filter-chip" data-filter="Murciélagos" type="button">Murciélagos</button><button class="filter-chip" data-filter="Anfibios" type="button">Anfibios</button><button class="filter-chip" data-filter="Escorpiones" type="button">Escorpiones</button></div><p id="speciesCount" class="form-help" aria-live="polite">13 fichas documentadas</p></div>
-<div class="documented-species-grid" id="documentedSpeciesGrid">
-<article class="documented-species-card" data-group="Anfibios" data-search="salamandra de leandra bolitoglossa leandrae anfibios quebrada la espuma, río frío, táchira; ejemplares reportados a unos 650 m s. n. m. (2012 y 2013).">
-<div class="documented-species-icon">🦎</div><div class="documented-species-meta"><span>Anfibios</span><span class="evidence-pill">Registro publicado</span></div><h2>Salamandra de Leandra</h2><p class="scientific-name"><em>Bolitoglossa leandrae</em></p><p class="locality">Quebrada La Espuma, Río Frío, Táchira; ejemplares reportados a unos 650 m s. n. m. (2012 y 2013).</p><a class="species-open" href="../especies/bolitoglossa-leandrae.html">Consultar ficha individual <span aria-hidden="true">→</span></a></article>
-<article class="documented-species-card" data-group="Anfibios" data-search="salamandra de tamá bolitoglossa tamaense anfibios matamula, entre bramón y delicias, y río chiquito, municipio junín; ejemplares reportados entre unos 2.000 y 2.020 m s. n. m.">
-<div class="documented-species-icon">🦎</div><div class="documented-species-meta"><span>Anfibios</span><span class="evidence-pill">Registro publicado</span></div><h2>Salamandra de Tamá</h2><p class="scientific-name"><em>Bolitoglossa tamaense</em></p><p class="locality">Matamula, entre Bramón y Delicias, y Río Chiquito, municipio Junín; ejemplares reportados entre unos 2.000 y 2.020 m s. n. m.</p><a class="species-open" href="../especies/bolitoglossa-tamaense.html">Consultar ficha individual <span aria-hidden="true">→</span></a></article>
-<article class="documented-species-card" data-group="Murciélagos" data-search="murciélago nectarívoro de luis manuel anoura luismanueli murciélagos identificado dentro de cueva las escaleras, estado táchira, durante un inventario publicado en 2016.">
-<div class="documented-species-icon">🦇</div><div class="documented-species-meta"><span>Murciélagos</span><span class="evidence-pill">Registro publicado</span></div><h2>Murciélago nectarívoro de Luis Manuel</h2><p class="scientific-name"><em>Anoura luismanueli</em></p><p class="locality">Identificado dentro de Cueva Las Escaleras, estado Táchira, durante un inventario publicado en 2016.</p><a class="species-open" href="../especies/anoura-luismanueli.html">Consultar ficha individual <span aria-hidden="true">→</span></a></article>
-<article class="documented-species-card" data-group="Murciélagos" data-search="murciélago frutero de cola corta carollia perspicillata murciélagos identificado dentro de cueva las escaleras, táchira, en el inventario publicado en 2016.">
-<div class="documented-species-icon">🦇</div><div class="documented-species-meta"><span>Murciélagos</span><span class="evidence-pill">Registro publicado</span></div><h2>Murciélago frutero de cola corta</h2><p class="scientific-name"><em>Carollia perspicillata</em></p><p class="locality">Identificado dentro de Cueva Las Escaleras, Táchira, en el inventario publicado en 2016.</p><a class="species-open" href="../especies/carollia-perspicillata.html">Consultar ficha individual <span aria-hidden="true">→</span></a></article>
-<article class="documented-species-card" data-group="Murciélagos" data-search="murciélago frutero grande artibeus amplus murciélagos identificado dentro de cueva las escaleras, estado táchira, en el inventario de 2016.">
-<div class="documented-species-icon">🦇</div><div class="documented-species-meta"><span>Murciélagos</span><span class="evidence-pill">Registro publicado</span></div><h2>Murciélago frutero grande</h2><p class="scientific-name"><em>Artibeus amplus</em></p><p class="locality">Identificado dentro de Cueva Las Escaleras, estado Táchira, en el inventario de 2016.</p><a class="species-open" href="../especies/artibeus-amplus.html">Consultar ficha individual <span aria-hidden="true">→</span></a></article>
-<article class="documented-species-card" data-group="Murciélagos" data-search="murciélago vampiro común desmodus rotundus murciélagos identificado dentro de cueva las escaleras, táchira, durante el inventario publicado en 2016.">
-<div class="documented-species-icon">🦇</div><div class="documented-species-meta"><span>Murciélagos</span><span class="evidence-pill">Registro publicado</span></div><h2>Murciélago vampiro común</h2><p class="scientific-name"><em>Desmodus rotundus</em></p><p class="locality">Identificado dentro de Cueva Las Escaleras, Táchira, durante el inventario publicado en 2016.</p><a class="species-open" href="../especies/desmodus-rotundus.html">Consultar ficha individual <span aria-hidden="true">→</span></a></article>
-<article class="documented-species-card" data-group="Murciélagos" data-search="murciélago vampiro de patas peludas diphylla ecaudata murciélagos identificado dentro de cueva las escaleras, estado táchira, en el inventario de 2016.">
-<div class="documented-species-icon">🦇</div><div class="documented-species-meta"><span>Murciélagos</span><span class="evidence-pill">Registro publicado</span></div><h2>Murciélago vampiro de patas peludas</h2><p class="scientific-name"><em>Diphylla ecaudata</em></p><p class="locality">Identificado dentro de Cueva Las Escaleras, estado Táchira, en el inventario de 2016.</p><a class="species-open" href="../especies/diphylla-ecaudata.html">Consultar ficha individual <span aria-hidden="true">→</span></a></article>
-<article class="documented-species-card" data-group="Escorpiones" data-search="escorpión de la especie tityus funestus tityus funestus escorpiones el catálogo de 2007 cita localidades de capacho (entre independencia y libertad), lobatera (el saladito, la montaña y borotá) y jáuregui (la grita y las porqueras).">
-<div class="documented-species-icon">🦂</div><div class="documented-species-meta"><span>Escorpiones</span><span class="evidence-pill">Registro publicado</span></div><h2>Escorpión de la especie Tityus funestus</h2><p class="scientific-name"><em>Tityus funestus</em></p><p class="locality">El catálogo de 2007 cita localidades de Capacho (entre Independencia y Libertad), Lobatera (El Saladito, La Montaña y Borotá) y Jáuregui (La Grita y Las Porqueras).</p><a class="species-open" href="../especies/tityus-funestus.html">Consultar ficha individual <span aria-hidden="true">→</span></a></article>
-<article class="documented-species-card" data-group="Aves" data-search="cristofué pitangus sulphuratus aves la lista oficial de aves del estado táchira (uvo, junio de 2024) registra la especie como residente (x), con tipo de registro c (especie colectada).">
-<div class="documented-species-icon">🐦</div><div class="documented-species-meta"><span>Aves</span><span class="evidence-pill">Registro publicado</span></div><h2>Cristofué</h2><p class="scientific-name"><em>Pitangus sulphuratus</em></p><p class="locality">La Lista oficial de aves del estado Táchira (UVO, junio de 2024) registra la especie como residente (X), con tipo de registro C (especie colectada).</p><a class="species-open" href="../especies/cristofue.html">Consultar ficha individual <span aria-hidden="true">→</span></a></article>
-<article class="documented-species-card" data-group="Aves" data-search="querrequerre cyanocorax yncas aves la uvo (junio de 2024) lo registra como residente (x), con tipo de registro c (especie colectada) en táchira.">
-<div class="documented-species-icon">🐦</div><div class="documented-species-meta"><span>Aves</span><span class="evidence-pill">Registro publicado</span></div><h2>Querrequerre</h2><p class="scientific-name"><em>Cyanocorax yncas</em></p><p class="locality">La UVO (junio de 2024) lo registra como residente (X), con tipo de registro C (especie colectada) en Táchira.</p><a class="species-open" href="../especies/querrequerre.html">Consultar ficha individual <span aria-hidden="true">→</span></a></article>
-<article class="documented-species-card" data-group="Aves" data-search="azulejo golondrina tersina viridis aves la uvo (junio de 2024) lo registra como residente (x), con tipo de registro c (especie colectada) en táchira.">
-<div class="documented-species-icon">🐦</div><div class="documented-species-meta"><span>Aves</span><span class="evidence-pill">Registro publicado</span></div><h2>Azulejo golondrina</h2><p class="scientific-name"><em>Tersina viridis</em></p><p class="locality">La UVO (junio de 2024) lo registra como residente (X), con tipo de registro C (especie colectada) en Táchira.</p><a class="species-open" href="../especies/azulejo-golondrina.html">Consultar ficha individual <span aria-hidden="true">→</span></a></article>
-<article class="documented-species-card" data-group="Aves" data-search="cucarachero común troglodytes aedon aves la uvo (junio de 2024) lo registra como residente (x), con tipo de registro c (especie colectada) en táchira.">
-<div class="documented-species-icon">🐦</div><div class="documented-species-meta"><span>Aves</span><span class="evidence-pill">Registro publicado</span></div><h2>Cucarachero común</h2><p class="scientific-name"><em>Troglodytes aedon</em></p><p class="locality">La UVO (junio de 2024) lo registra como residente (X), con tipo de registro C (especie colectada) en Táchira.</p><a class="species-open" href="../especies/cucarachero-comun.html">Consultar ficha individual <span aria-hidden="true">→</span></a></article>
-<article class="documented-species-card" data-group="Aves" data-search="colibrí orejivioleta grande colibri coruscans aves la uvo (junio de 2024) lo registra como residente (x), con tipo de registro c (especie colectada) en táchira.">
-<div class="documented-species-icon">🐦</div><div class="documented-species-meta"><span>Aves</span><span class="evidence-pill">Registro publicado</span></div><h2>Colibrí orejivioleta grande</h2><p class="scientific-name"><em>Colibri coruscans</em></p><p class="locality">La UVO (junio de 2024) lo registra como residente (X), con tipo de registro C (especie colectada) en Táchira.</p><a class="species-open" href="../especies/colibri-orejivioleta.html">Consultar ficha individual <span aria-hidden="true">→</span></a></article>
-</div>
-<div class="species-empty" id="speciesEmpty" hidden>No se encontraron fichas con esos criterios. Prueba otro nombre o selecciona «Todos».</div>
-<div class="regional-note"><strong>¿Qué falta por documentar?</strong> En esta versión no asignamos nombres científicos concretos a los tuqueques, las arañas, las serpientes o los polinizadores observados de manera general. Para añadir especies a esos grupos necesitamos un registro confiable, una identificación revisada y una localidad precisa. El equipo puede registrar el grupo sin manipular ni acercarse al animal.</div>
-<div class="page-actions"><a class="btn btn-dark" href="observaciones.html">Registrar una observación del equipo</a><a class="btn btn-soft" href="tachira.html">Ver el resumen de biodiversidad regional</a></div>
-</div></section></main>
-<footer><div class="container footer-inner"><span>«Cada especie tiene un lugar y una función en el ecosistema».</span><span class="team">Guía educativa · Ingeniería en Informática · UNELLEZ · Estado Táchira</span><a href="referencias.html">Fuentes y créditos</a></div></footer><script src="../js/navegacion.js" defer></script><script src="../js/especies.js" defer></script></body></html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Fichas individuales de especies con registros documentados en el estado Táchira."
+    />
+    <meta name="theme-color" content="#173f35" />
+    <title>Especies documentadas en Táchira | Guía de fauna</title>
+    <link rel="stylesheet" href="../css/estilos.css" />
+    <link rel="stylesheet" href="../css/especies.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="container nav">
+        <a class="brand" href="../index.html"
+          ><span class="brand-mark">🌿</span
+          ><span>Fauna cercana<small>Guía educativa · Táchira</small></span></a
+        >
+        <button
+          class="menu-toggle"
+          id="menuToggle"
+          type="button"
+          aria-label="Abrir menú"
+          aria-expanded="false"
+        >
+          ☰
+        </button>
+        <nav class="nav-links" id="navLinks" aria-label="Navegación principal">
+          <a href="../index.html">Inicio</a
+          ><a href="../pages/fauna.html">Explorar fauna</a
+          ><a href="../pages/tachira.html">Táchira</a
+          ><a
+            href="../pages/especies.html"
+            class="is-active"
+            aria-current="page"
+            >Especies</a
+          ><a href="../pages/galeria.html">Fotografías</a
+          ><a href="../pages/observaciones.html">Registrar</a
+          ><a href="../pages/seguridad.html">Cómo actuar</a
+          ><a href="../pages/mitos.html">Mitos</a
+          ><a href="../pages/reto.html">Mini reto</a
+          ><a href="../pages/proyecto.html">Proyecto</a
+          ><a href="../pages/referencias.html">Referencias</a>
+        </nav>
+      </div>
+    </header>
+    <main>
+      <section class="page-banner">
+        <div class="container">
+          <div class="kicker">Registros regionales consultados</div>
+          <h1>Especies documentadas en Táchira</h1>
+          <p>
+            Conoce ejemplos respaldados por listas oficiales, inventarios y
+            publicaciones científicas. Cada ficha señala dónde se obtuvo el
+            registro y qué permite afirmar la fuente.
+          </p>
+        </div>
+      </section>
+      <section class="page-content">
+        <div class="container">
+          <div class="regional-note species-intro">
+            <strong>Importante:</strong> una especie documentada en el estado no
+            necesariamente vive en cada municipio, patio o vivienda. Estas
+            fichas complementan los nueve grupos educativos de la propuesta,
+            pero no sustituyen la observación de campo del equipo ni permiten
+            identificar un ejemplar encontrado en casa.
+          </div>
+          <div class="species-tools">
+            <label for="speciesSearch"
+              >Buscar por nombre común, científico o localidad</label
+            ><input
+              id="speciesSearch"
+              type="search"
+              placeholder="Ej. cristofué, Tityus, Río Frío..."
+            />
+            <div
+              class="species-filters"
+              role="group"
+              aria-label="Filtrar por grupo"
+            >
+              <button
+                class="filter-chip active"
+                data-filter="todos"
+                type="button"
+              >
+                Todos</button
+              ><button class="filter-chip" data-filter="Aves" type="button">
+                Aves</button
+              ><button
+                class="filter-chip"
+                data-filter="Murciélagos"
+                type="button"
+              >
+                Murciélagos</button
+              ><button class="filter-chip" data-filter="Anfibios" type="button">
+                Anfibios</button
+              ><button
+                class="filter-chip"
+                data-filter="Escorpiones"
+                type="button"
+              >
+                Escorpiones
+              </button>
+            </div>
+            <p id="speciesCount" class="form-help" aria-live="polite">
+              13 fichas documentadas
+            </p>
+          </div>
+          <div class="documented-species-grid" id="documentedSpeciesGrid">
+            <article
+              class="documented-species-card"
+              data-group="Anfibios"
+              data-search="salamandra de leandra bolitoglossa leandrae anfibios quebrada la espuma, río frío, táchira; ejemplares reportados a unos 650 m s. n. m. (2012 y 2013)."
+            >
+              <div class="documented-species-icon">🦎</div>
+              <div class="documented-species-meta">
+                <span>Anfibios</span
+                ><span class="evidence-pill">Registro publicado</span>
+              </div>
+              <h2>Salamandra de Leandra</h2>
+              <p class="scientific-name"><em>Bolitoglossa leandrae</em></p>
+              <p class="locality">
+                Quebrada La Espuma, Río Frío, Táchira; ejemplares reportados a
+                unos 650 m s. n. m. (2012 y 2013).
+              </p>
+              <a
+                class="species-open"
+                href="../especies/bolitoglossa-leandrae.html"
+                >Consultar ficha individual <span aria-hidden="true">→</span></a
+              >
+            </article>
+            <article
+              class="documented-species-card"
+              data-group="Anfibios"
+              data-search="salamandra de tamá bolitoglossa tamaense anfibios matamula, entre bramón y delicias, y río chiquito, municipio junín; ejemplares reportados entre unos 2.000 y 2.020 m s. n. m."
+            >
+              <div class="documented-species-icon">🦎</div>
+              <div class="documented-species-meta">
+                <span>Anfibios</span
+                ><span class="evidence-pill">Registro publicado</span>
+              </div>
+              <h2>Salamandra de Tamá</h2>
+              <p class="scientific-name"><em>Bolitoglossa tamaense</em></p>
+              <p class="locality">
+                Matamula, entre Bramón y Delicias, y Río Chiquito, municipio
+                Junín; ejemplares reportados entre unos 2.000 y 2.020 m s. n. m.
+              </p>
+              <a
+                class="species-open"
+                href="../especies/bolitoglossa-tamaense.html"
+                >Consultar ficha individual <span aria-hidden="true">→</span></a
+              >
+            </article>
+            <article
+              class="documented-species-card"
+              data-group="Murciélagos"
+              data-search="murciélago nectarívoro de luis manuel anoura luismanueli murciélagos identificado dentro de cueva las escaleras, estado táchira, durante un inventario publicado en 2016."
+            >
+              <div class="documented-species-icon">🦇</div>
+              <div class="documented-species-meta">
+                <span>Murciélagos</span
+                ><span class="evidence-pill">Registro publicado</span>
+              </div>
+              <h2>Murciélago nectarívoro de Luis Manuel</h2>
+              <p class="scientific-name"><em>Anoura luismanueli</em></p>
+              <p class="locality">
+                Identificado dentro de Cueva Las Escaleras, estado Táchira,
+                durante un inventario publicado en 2016.
+              </p>
+              <a class="species-open" href="../especies/anoura-luismanueli.html"
+                >Consultar ficha individual <span aria-hidden="true">→</span></a
+              >
+            </article>
+            <article
+              class="documented-species-card"
+              data-group="Murciélagos"
+              data-search="murciélago frutero de cola corta carollia perspicillata murciélagos identificado dentro de cueva las escaleras, táchira, en el inventario publicado en 2016."
+            >
+              <div class="documented-species-icon">🦇</div>
+              <div class="documented-species-meta">
+                <span>Murciélagos</span
+                ><span class="evidence-pill">Registro publicado</span>
+              </div>
+              <h2>Murciélago frutero de cola corta</h2>
+              <p class="scientific-name"><em>Carollia perspicillata</em></p>
+              <p class="locality">
+                Identificado dentro de Cueva Las Escaleras, Táchira, en el
+                inventario publicado en 2016.
+              </p>
+              <a
+                class="species-open"
+                href="../especies/carollia-perspicillata.html"
+                >Consultar ficha individual <span aria-hidden="true">→</span></a
+              >
+            </article>
+            <article
+              class="documented-species-card"
+              data-group="Murciélagos"
+              data-search="murciélago frutero grande artibeus amplus murciélagos identificado dentro de cueva las escaleras, estado táchira, en el inventario de 2016."
+            >
+              <div class="documented-species-icon">🦇</div>
+              <div class="documented-species-meta">
+                <span>Murciélagos</span
+                ><span class="evidence-pill">Registro publicado</span>
+              </div>
+              <h2>Murciélago frutero grande</h2>
+              <p class="scientific-name"><em>Artibeus amplus</em></p>
+              <p class="locality">
+                Identificado dentro de Cueva Las Escaleras, estado Táchira, en
+                el inventario de 2016.
+              </p>
+              <a class="species-open" href="../especies/artibeus-amplus.html"
+                >Consultar ficha individual <span aria-hidden="true">→</span></a
+              >
+            </article>
+            <article
+              class="documented-species-card"
+              data-group="Murciélagos"
+              data-search="murciélago vampiro común desmodus rotundus murciélagos identificado dentro de cueva las escaleras, táchira, durante el inventario publicado en 2016."
+            >
+              <div class="documented-species-icon">🦇</div>
+              <div class="documented-species-meta">
+                <span>Murciélagos</span
+                ><span class="evidence-pill">Registro publicado</span>
+              </div>
+              <h2>Murciélago vampiro común</h2>
+              <p class="scientific-name"><em>Desmodus rotundus</em></p>
+              <p class="locality">
+                Identificado dentro de Cueva Las Escaleras, Táchira, durante el
+                inventario publicado en 2016.
+              </p>
+              <a class="species-open" href="../especies/desmodus-rotundus.html"
+                >Consultar ficha individual <span aria-hidden="true">→</span></a
+              >
+            </article>
+            <article
+              class="documented-species-card"
+              data-group="Murciélagos"
+              data-search="murciélago vampiro de patas peludas diphylla ecaudata murciélagos identificado dentro de cueva las escaleras, estado táchira, en el inventario de 2016."
+            >
+              <div class="documented-species-icon">🦇</div>
+              <div class="documented-species-meta">
+                <span>Murciélagos</span
+                ><span class="evidence-pill">Registro publicado</span>
+              </div>
+              <h2>Murciélago vampiro de patas peludas</h2>
+              <p class="scientific-name"><em>Diphylla ecaudata</em></p>
+              <p class="locality">
+                Identificado dentro de Cueva Las Escaleras, estado Táchira, en
+                el inventario de 2016.
+              </p>
+              <a class="species-open" href="../especies/diphylla-ecaudata.html"
+                >Consultar ficha individual <span aria-hidden="true">→</span></a
+              >
+            </article>
+            <article
+              class="documented-species-card"
+              data-group="Escorpiones"
+              data-search="escorpión de la especie tityus funestus tityus funestus escorpiones el catálogo de 2007 cita localidades de capacho (entre independencia y libertad), lobatera (el saladito, la montaña y borotá) y jáuregui (la grita y las porqueras)."
+            >
+              <div class="documented-species-icon">🦂</div>
+              <div class="documented-species-meta">
+                <span>Escorpiones</span
+                ><span class="evidence-pill">Registro publicado</span>
+              </div>
+              <h2>Escorpión de la especie Tityus funestus</h2>
+              <p class="scientific-name"><em>Tityus funestus</em></p>
+              <p class="locality">
+                El catálogo de 2007 cita localidades de Capacho (entre
+                Independencia y Libertad), Lobatera (El Saladito, La Montaña y
+                Borotá) y Jáuregui (La Grita y Las Porqueras).
+              </p>
+              <a class="species-open" href="../especies/tityus-funestus.html"
+                >Consultar ficha individual <span aria-hidden="true">→</span></a
+              >
+            </article>
+            <article
+              class="documented-species-card"
+              data-group="Aves"
+              data-search="cristofué pitangus sulphuratus aves la lista oficial de aves del estado táchira (uvo, junio de 2024) registra la especie como residente (x), con tipo de registro c (especie colectada)."
+            >
+              <div class="documented-species-icon">🐦</div>
+              <div class="documented-species-meta">
+                <span>Aves</span
+                ><span class="evidence-pill">Registro publicado</span>
+              </div>
+              <h2>Cristofué</h2>
+              <p class="scientific-name"><em>Pitangus sulphuratus</em></p>
+              <p class="locality">
+                La Lista oficial de aves del estado Táchira (UVO, junio de 2024)
+                registra la especie como residente (X), con tipo de registro C
+                (especie colectada).
+              </p>
+              <a class="species-open" href="../especies/cristofue.html"
+                >Consultar ficha individual <span aria-hidden="true">→</span></a
+              >
+            </article>
+            <article
+              class="documented-species-card"
+              data-group="Aves"
+              data-search="querrequerre cyanocorax yncas aves la uvo (junio de 2024) lo registra como residente (x), con tipo de registro c (especie colectada) en táchira."
+            >
+              <div class="documented-species-icon">🐦</div>
+              <div class="documented-species-meta">
+                <span>Aves</span
+                ><span class="evidence-pill">Registro publicado</span>
+              </div>
+              <h2>Querrequerre</h2>
+              <p class="scientific-name"><em>Cyanocorax yncas</em></p>
+              <p class="locality">
+                La UVO (junio de 2024) lo registra como residente (X), con tipo
+                de registro C (especie colectada) en Táchira.
+              </p>
+              <a class="species-open" href="../especies/querrequerre.html"
+                >Consultar ficha individual <span aria-hidden="true">→</span></a
+              >
+            </article>
+            <article
+              class="documented-species-card"
+              data-group="Aves"
+              data-search="azulejo golondrina tersina viridis aves la uvo (junio de 2024) lo registra como residente (x), con tipo de registro c (especie colectada) en táchira."
+            >
+              <div class="documented-species-icon">🐦</div>
+              <div class="documented-species-meta">
+                <span>Aves</span
+                ><span class="evidence-pill">Registro publicado</span>
+              </div>
+              <h2>Azulejo golondrina</h2>
+              <p class="scientific-name"><em>Tersina viridis</em></p>
+              <p class="locality">
+                La UVO (junio de 2024) lo registra como residente (X), con tipo
+                de registro C (especie colectada) en Táchira.
+              </p>
+              <a class="species-open" href="../especies/azulejo-golondrina.html"
+                >Consultar ficha individual <span aria-hidden="true">→</span></a
+              >
+            </article>
+            <article
+              class="documented-species-card"
+              data-group="Aves"
+              data-search="cucarachero común troglodytes aedon aves la uvo (junio de 2024) lo registra como residente (x), con tipo de registro c (especie colectada) en táchira."
+            >
+              <div class="documented-species-icon">🐦</div>
+              <div class="documented-species-meta">
+                <span>Aves</span
+                ><span class="evidence-pill">Registro publicado</span>
+              </div>
+              <h2>Cucarachero común</h2>
+              <p class="scientific-name"><em>Troglodytes aedon</em></p>
+              <p class="locality">
+                La UVO (junio de 2024) lo registra como residente (X), con tipo
+                de registro C (especie colectada) en Táchira.
+              </p>
+              <a class="species-open" href="../especies/cucarachero-comun.html"
+                >Consultar ficha individual <span aria-hidden="true">→</span></a
+              >
+            </article>
+            <article
+              class="documented-species-card"
+              data-group="Aves"
+              data-search="colibrí orejivioleta grande colibri coruscans aves la uvo (junio de 2024) lo registra como residente (x), con tipo de registro c (especie colectada) en táchira."
+            >
+              <div class="documented-species-icon">🐦</div>
+              <div class="documented-species-meta">
+                <span>Aves</span
+                ><span class="evidence-pill">Registro publicado</span>
+              </div>
+              <h2>Colibrí orejivioleta grande</h2>
+              <p class="scientific-name"><em>Colibri coruscans</em></p>
+              <p class="locality">
+                La UVO (junio de 2024) lo registra como residente (X), con tipo
+                de registro C (especie colectada) en Táchira.
+              </p>
+              <a
+                class="species-open"
+                href="../especies/colibri-orejivioleta.html"
+                >Consultar ficha individual <span aria-hidden="true">→</span></a
+              >
+            </article>
+          </div>
+          <div class="species-empty" id="speciesEmpty" hidden>
+            No se encontraron fichas con esos criterios. Prueba otro nombre o
+            selecciona «Todos».
+          </div>
+          <div class="regional-note">
+            <strong>¿Qué falta por documentar?</strong> En esta versión no
+            asignamos nombres científicos concretos a los tuqueques, las arañas,
+            las serpientes o los polinizadores observados de manera general.
+            Para añadir especies a esos grupos necesitamos un registro
+            confiable, una identificación revisada y una localidad precisa. El
+            equipo puede registrar el grupo sin manipular ni acercarse al
+            animal.
+          </div>
+          <div class="page-actions">
+            <a class="btn btn-dark" href="observaciones.html"
+              >Registrar una observación del equipo</a
+            ><a class="btn btn-soft" href="tachira.html"
+              >Ver el resumen de biodiversidad regional</a
+            >
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <div class="container footer-inner">
+        <span
+          >«Cada especie tiene un lugar y una función en el ecosistema».</span
+        ><span class="team"
+          >Guía educativa · Ingeniería en Informática · UNELLEZ · Estado
+          Táchira</span
+        ><a href="referencias.html">Fuentes y créditos</a>
+      </div>
+    </footer>
+    <script src="../js/navegacion.js" defer></script>
+    <script src="../js/especies.js" defer></script>
+  </body>
+</html>
