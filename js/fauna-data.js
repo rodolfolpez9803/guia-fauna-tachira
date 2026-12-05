@@ -1,7 +1,7 @@
 // Datos de los nueve grupos incluidos en la propuesta educativa original.
 window.FAUNA_ANIMALS = [
   {
-    "image": "lagartijas.webp",
+    "image": "lagartijas.png",
     "imageAlt": "Ilustración de una lagartija trepando una pared",
     "id": "lagartijas",
     "name": "Tuqueques y otras lagartijas",
@@ -33,7 +33,7 @@ window.FAUNA_ANIMALS = [
     "regionalUrl": "https://www.inaturalist.org/places/tachira-ve"
   },
   {
-    "image": "ranas.webp",
+    "image": "ranas.png",
     "imageAlt": "Ilustración de una rana sobre una hoja",
     "id": "ranas",
     "name": "Sapos y ranas",
@@ -73,7 +73,7 @@ window.FAUNA_ANIMALS = [
     "regionalUrl": "https://www.researchgate.net/publication/235991886_Catalogo_de_los_escorpiones_de_Venezuela_Arachnida_Scorpiones"
   },
   {
-    "image": "zarigueyas.webp",
+    "image": "zarigueyas.png",
     "imageAlt": "Ilustración de un rabipelado sobre una rama",
     "id": "zarigueyas",
     "name": "Rabipelados o zarigüeyas",
@@ -92,7 +92,7 @@ window.FAUNA_ANIMALS = [
     "regionalUrl": "https://bibliofep.fundacionempresaspolar.org/media/1378335/gv_t7_c55_p128_241_tachira_lres_single_preview.pdf"
   },
   {
-    "image": "murcielagos.webp",
+    "image": "murcielagos.png",
     "imageAlt": "Ilustración de un murciélago colgado de una rama",
     "id": "murcielagos",
     "name": "Murciélagos",
@@ -115,7 +115,7 @@ window.FAUNA_ANIMALS = [
     "regionalUrl": "https://caves.org/wp-content/uploads/2022/05/JCKS-78-03-full.pdf"
   },
   {
-    "image": "serpientes.webp",
+    "image": "serpientes.png",
     "imageAlt": "Ilustración de una serpiente sobre hojas del suelo",
     "id": "serpientes",
     "name": "Serpientes y culebras",
@@ -139,7 +139,7 @@ window.FAUNA_ANIMALS = [
     "regionalUrl": "https://bibliofep.fundacionempresaspolar.org/media/1378335/gv_t7_c55_p128_241_tachira_lres_single_preview.pdf"
   },
   {
-    "image": "polinizadores.webp",
+    "image": "polinizadores.png",
     "imageAlt": "Ilustración de una abeja y una mariposa sobre una flor",
     "id": "polinizadores",
     "name": "Abejas, avispas y mariposas",
@@ -159,7 +159,7 @@ window.FAUNA_ANIMALS = [
     "regionalUrl": "https://www.inaturalist.org/places/tachira-ve"
   },
   {
-    "image": "aves.webp",
+    "image": "aves.png",
     "imageAlt": "Ilustración de un ave posada en una rama",
     "id": "aves",
     "name": "Aves pequeñas y aves de jardín",
